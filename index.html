@@ -366,10 +366,24 @@ body, #wrapwrap{background:var(--sj-bg)}
     }
     L.circleMarker(START, { radius: 8, color: "#ffffff", weight: 3, fillColor: "#1d1d1b", fillOpacity: 1 })
       .bindTooltip("Start en aankomst: Sint-Jorisschool", { direction: "top" }).addTo(map);
-    map.fitBounds(all.getBounds(), { padding: [20, 20] });
+    function fit() {
+      var b = all.getBounds();
+      if (b.isValid()) { map.fitBounds(b, { padding: [20, 20] }); }
+    }
+    // Laadt de pagina onzichtbaar (achtergrondtab, verborgen frame), dan heeft de kaart
+    // nog geen grootte en zoomt fitBounds uit tot de hele wereld. Zodra de kaart een
+    // grootte krijgt, opnieuw op de routes inzoomen.
+    function hasSize() { return el.clientWidth > 0 && el.clientHeight > 0; }
+    var fitted = hasSize();
+    fit();
     drawArrows();
     map.on("moveend", drawArrows);
-    window.addEventListener("resize", function () { map.invalidateSize(); });
+    function onResize() {
+      map.invalidateSize();
+      if (!fitted && hasSize()) { fitted = true; fit(); }
+    }
+    window.addEventListener("resize", onResize);
+    if (window.ResizeObserver) { new ResizeObserver(onResize).observe(el); }
     el._sjLayers = layers;
     el._sjAll = all;
     el._sjDraw = drawArrows;
