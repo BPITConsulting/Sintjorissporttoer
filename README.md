@@ -4,7 +4,7 @@ Website van de fietstoertocht van de Sint-Jorisschool Menen (zondag 19 april 202
 
 Gehost met GitHub Pages vanaf de branch `main` (map `/`): <https://sint-jorissporttoer.be>
 
-Het domein staat bij GoDaddy: 4 A-records voor `@` naar de GitHub Pages-adressen (185.199.108-111.153) en een CNAME `www` naar `bertpinoy.github.io`. Het bestand `CNAME` in deze repo koppelt het domein aan de site.
+Het domein staat bij GoDaddy: 4 A-records voor `@` naar de GitHub Pages-adressen (185.199.108-111.153) en een CNAME `www` naar `bpitconsulting.github.io`. Het bestand `CNAME` in deze repo koppelt het domein aan de site.
 
 | Bestand / map | Wat |
 |---|---|
