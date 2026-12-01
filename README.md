@@ -14,6 +14,7 @@ Het domein staat bij GoDaddy: 4 A-records voor `@` naar de GitHub Pages-adressen
 | `sint-jorisschool-logo.png` | Logo van de school (ook favicon) |
 | `og-image.png` | Deelafbeelding (1200×630) voor Facebook, WhatsApp, LinkedIn |
 | `robots.txt`, `sitemap.xml` | Voor zoekmachines |
+| `google52d7d830d9411f84.html` | Verificatie voor Google Search Console; niet verwijderen |
 
 ## Aanpassen
 
