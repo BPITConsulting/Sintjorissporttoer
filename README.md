@@ -1,6 +1,6 @@
 # De Sint-Joris Sporttoer
 
-Website van de fietstoertocht van de Sint-Jorisschool Menen (zondag 19 april 2026): family tour 12 km en cyclo 50, 70 en 100 km.
+Website van de fietstoertocht van de Sint-Jorisschool Menen (zondag 18 april 2027): family tour 12 km en cyclo 50, 70 en 100 km.
 
 Gehost met GitHub Pages vanaf de branch `main` (map `/`): <https://sint-jorissporttoer.be>
 
